@@ -20,7 +20,7 @@
 | Eagle Documentation  | **3/21:** Eagle Layout | **3/23:** Eagle Librarian | **Lab 8:** PCB Design| 
 | FreeCAD | **3/28:** Fusion 360 Part Design | **3/30:** Fusion 360 Eagle Integration | **Lab 9:** Design light sensor enclosure | 
 | CH19 Power Management | **4/4:** [Power Modes](lectures/power_modes.pdf)| **4/6:** FreeRTOS Overview |  | 
-| CH23 FreeRTOS | **4/11:** FreeRTOS I  | **4/13** Percepio Tracealyzer | [Final Report](Final_Document) |
+| CH23 FreeRTOS | **4/11:** FreeRTOS I  | **4/13** Percepio Tracealyzer | Final Report |
 | Presentations | **4/18:** FreeRTOS II  | **4/20:** Work Session  | No Meeting |
 | Presentations | **4/25:** Work Session  | **4/27:** Work Session  | No Meeting |
 
