@@ -7,18 +7,18 @@
 
 | Readings | Tues | Thurs | Fri |
 |:---: |:---:|:----:|:---:|
-| CH1 STM32 Portfolio, [Github, Pro Git p1-100](docs/progit.pdf) | **1/10:** [Introduction](lectures/introduction.pdf) | **1/12:** [STM32](lectures/lecture_5_stm32.pdf) | [**Lab 1: Design Document/Repository Setup**](Lab1) |
-| CH6 GPIO/CH8 UART| **1/17:** No Class | **1/19:** UART Communication | [**Lab 2:** LED commands using UART](Lab2) |
-| CH5 Debugging/CH7 Interrupts | **1/24:** [Debugging/GDB](lectures/lecture_7_debugging.pdf)/[Gdb Tutorial](Gdb) | **1/26:** [Interrupts](lectures/lecture_8_interrupts.pdf)/[Oscilloscope Protocol Analyzer](lectures/oscilloscope_protocol_analyzer.pdf) | [**Lab 3:** USART Command Terminal](Lab3) |
-| CH10 Clock Tree/CH11 Timers/CH18 RTC| **1/30:** [Systick/RTC](lectures/lecture_12_rtc.pdf) | **2/2:** Timers | [**Lab 4:** Set Time/Date Commands](lab4) | 
-| CH12 A2D/CH9 DMA| **2/7:** [Timers/Light Sensor](lectures/timers_s20.pdf)| **2/9:** Lab 4 Coding | [**Lab 5:** Sensor Commands for light sensor, battery voltage, and ambient temperature](Lab5)|
+| CH1 STM32 Portfolio, [Github, Pro Git p1-100](docs/progit.pdf) | **1/10:** [Introduction](lectures/introduction.pdf) | **1/12:** [STM32](lectures/lecture_5_stm32.pdf) | **Lab 1: Design Document/Repository Setup** |
+| CH6 GPIO/CH8 UART| **1/17:** No Class | **1/19:** UART Communication | **Lab 2:** LED commands using UART |
+| CH5 Debugging/CH7 Interrupts | **1/24:** [Debugging/GDB](lectures/lecture_7_debugging.pdf)/[Gdb Tutorial](Gdb) | **1/26:** [Interrupts](lectures/lecture_8_interrupts.pdf)/[Oscilloscope Protocol Analyzer](lectures/oscilloscope_protocol_analyzer.pdf) | Lab 3:** USART Command Terminal |
+| CH10 Clock Tree/CH11 Timers/CH18 RTC| **1/30:** [Systick/RTC](lectures/lecture_12_rtc.pdf) | **2/2:** Timers | **Lab 4:** Set Time/Date Commands | 
+| CH12 A2D/CH9 DMA| **2/7:** [Timers/Light Sensor](lectures/timers_s20.pdf)| **2/9:** Lab 4 Coding | Lab 5: Sensor Commands for light sensor, battery voltage, and ambient temperature|
 | Sensor Read  | **2/14:** [Analog Electronics](lectures/analog_s20.pdf) | **2/16:** Lab 5 Coding | Lab 5 Continued |
-| Exam Preparation  | **2/21:** [Exam Review](Exam1) | **2/23:** Midterm Exam | **Lab 6:** [Flash Commands](Lab6) |
+| Exam Preparation  | **2/21:** [Exam Review](Exam1) | **2/23:** Midterm Exam | **Lab 6:** Flash Commands |
 | CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** [Memory](lectures/lecture_13_flash.pdf) | **3/2** Lab 6 Coding | Lab 6 Continued |
-| Eagle | **3/7:** [PCB Design](lectures/pcb_introduction.pdf) | **3/9:** Eagle Schematic | **Lab 7:** [System Schematic Design](Lab7) |
+| Eagle | **3/7:** [PCB Design](lectures/pcb_introduction.pdf) | **3/9:** Eagle Schematic | **Lab 7:** System Schematic Design |
 | Spring Break | **3/14:** Spring Break | **3/16:** Spring Break | Spring Break | 
-| Eagle Documentation  | **3/21:** Eagle Layout | **3/23:** Eagle Librarian | **Lab 8:** [PCB Design](Lab8)| 
-| FreeCAD | **3/28:** Fusion 360 Part Design | **3/30:** Fusion 360 Eagle Integration | **Lab 9:** [Design light sensor enclosure](Lab9)| 
+| Eagle Documentation  | **3/21:** Eagle Layout | **3/23:** Eagle Librarian | **Lab 8:** PCB Design| 
+| FreeCAD | **3/28:** Fusion 360 Part Design | **3/30:** Fusion 360 Eagle Integration | **Lab 9:** Design light sensor enclosure | 
 | CH19 Power Management | **4/4:** [Power Modes](lectures/power_modes.pdf)| **4/6:** FreeRTOS Overview |  | 
 | CH23 FreeRTOS | **4/11:** FreeRTOS I  | **4/13** Percepio Tracealyzer | [Final Report](Final_Document) |
 | Presentations | **4/18:** FreeRTOS II  | **4/20:** Work Session  | No Meeting |
