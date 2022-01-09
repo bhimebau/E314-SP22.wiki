@@ -4,7 +4,7 @@
 
 **In this lab, you will:** 
 
-* Create a VMware Ubuntu 20.04 Virtual Machine
+* Create a VMware Ubuntu 21.10 Virtual Machine
 * Create a development repository in IU github called
   **ES-SPRING-2022** for shared work created by you and your partner.
 * Updating your Design Documentation
@@ -24,7 +24,7 @@ You will need off campus and local access to a linux machine
 on the machine or host). This can be a physical machine or a virtual
 machine. If you already have a linux machine that is in the Debian
 lineage, you should be good. If you are creating a new machine, please
-use Ubuntu 20.04.
+use Ubuntu 21.10.
 
 If you do not already use a virtual machine manager, you can request a
 free [VMware Academy
