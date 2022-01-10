@@ -4,9 +4,9 @@
 
 **In this lab, you will:** 
 
-* Create a VMware Ubuntu 20.04 Virtual Machine
+* Create a VMware Ubuntu 21.10 Virtual Machine
 * Create a development repository in IU github called
-  **ES-SPRING-2021** for shared work created by you and your partner.
+  **ES-SPRING-2022** for shared work created by you and your partner.
 * Updating your Design Documentation
 
 ## 2) Resources
@@ -24,7 +24,7 @@ You will need off campus and local access to a linux machine
 on the machine or host). This can be a physical machine or a virtual
 machine. If you already have a linux machine that is in the Debian
 lineage, you should be good. If you are creating a new machine, please
-use Ubuntu 20.04.
+use Ubuntu 21.10.
 
 If you do not already use a virtual machine manager, you can request a
 free [VMware Academy
@@ -46,14 +46,14 @@ You will be working in a team of 2 people. To share design artifacts,
 you should create an IU Github respository.
 
 One partner will be creating a **private** repository called
-**ES-SPRING-2021** that you will be shared the others in your team. This repository
+**ES-SPRING-2022** that you will be shared the others in your team. This repository
 will have the capability of pulling from the class repository to pick
 up code samples and templates for each lab.
 
 ### 4.1) Creation
 
 One partner should create a **private** repository called
-**ES-SPRING-2021** on [IU Github](https://github.iu.edu). If you need
+**ES-SPRING-2022** on [IU Github](https://github.iu.edu). If you need
 help on how to complete this task, please take a look at the following
 tutorial: [article](https://help.github.com/articles/create-a-repo)).
 
@@ -64,20 +64,20 @@ Additionally, you should add the following users to this repository.
 
 ### 4.2) Duplication
 
-The [course repository](https://github.iu.edu/SICE-E314/Spring-2021)
+The [course repository](https://github.iu.edu/SICE-E314/Spring-2022)
 should be duplicated using the approach outlined here:
 [Duplicating a Repository](https://help.github.com/articles/duplicating-a-repository).
 
-* Change directories to a scratch area. Create a bare clone of the Spring-2021 repository using:
+* Change directories to a scratch area. Create a bare clone of the Spring-2022 repository using:
 
 ```bash
-git clone --bare git@github.iu.edu:SICE-E314/Spring-2021.git
+git clone --bare git@github.iu.edu:SICE-E314/Spring-2022.git
 ```
 
-* Enter the Spring-2021 directory
+* Enter the Spring-2022 directory
 
 ```bash
-cd Spring-2021.git
+cd Spring-2022.git
 ```
 
 * Push this repo data to your partner shared repository relacing
@@ -91,11 +91,11 @@ git push --mirror yourreponame
 ```
 
 * If all went well and your shared repository has the data, you can
-  remove the Spring-2021 directory because it is no longer needed.
+  remove the Spring-2022 directory because it is no longer needed.
 
 ```bash
 cd ..
-rm -r Spring-2021.git
+rm -r Spring-2022.git
 ```
 
 ### 4.3) Remote Setup
@@ -105,13 +105,13 @@ You will need to keep the original course repository as an upstream
   periodically with new lab material. Adding an upstream remote will
   allow you to keep your copy synchronized with updated lab material.
 
-* Clone your **ES-SPRING-2021** to your home directory. (Both partners
+* Clone your **ES-SPRING-2022** to your home directory. (Both partners
   will need to do this)
 * Add an upstream remote to your repository. (Both partners will need
   to do this)
 
 ```bash
-git remote add upstream git@github.iu.edu:SICE-E314/Spring-2021.git
+git remote add upstream git@github.iu.edu:SICE-E314/Spring-2022.git
 ```
 
 * In the future, you can pull in updates to the course repository
@@ -151,7 +151,7 @@ Write a 500-750 word report based on the introduction to the light sensor projec
 The URL will look something like the following: 
   
 ```bash
-https://github.iu.edu/SICE-E314/Spring-2021/commit/1247bbd3f75f1d5cdf9aafd13db52de9405310df
+https://github.iu.edu/SICE-E314/Spring-2022/commit/1247bbd3f75f1d5cdf9aafd13db52de9405310df
 ```
 
 Notice that the commit's unique has 
