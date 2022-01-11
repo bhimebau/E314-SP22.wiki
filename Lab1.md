@@ -116,10 +116,10 @@ git remote add upstream git@github.iu.edu:SICE-E314/Spring-2022.git
 
 * In the future, you can pull in updates to the course repository
   using a **git pull** command directed at the **upstream** remote on
-  the **master** branch.
+  the **main** branch.
 
 ```bash
-git pull upstream master
+git pull upstream main
 ```
 
 ### 5) Report on the Light Sensor Project 
