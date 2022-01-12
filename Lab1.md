@@ -124,7 +124,7 @@ git pull upstream main
 
 ### 5) Report on the Light Sensor Project 
 
-Write a 500-750 word report based on the introduction to the light sensor project and the visit from Andrea Crain. Your report should contain the following sections. 
+Write a 500-750 word report based on the introduction to the light sensor project. Your report should contain the following sections. 
 
 * Problem Statement: What is the problem that needs to be being
   addressed by the embedded system being designed?
