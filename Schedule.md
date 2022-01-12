@@ -5,7 +5,7 @@
 
 **Unless specified otherwise, readings will come from [Mastering the STM32](https://leanpub.com/mastering-stm32)**
 
-| Readings | Tues | Thurs | Fri |
+| Readings | Mon | Wed | Fri |
 |:---: |:---:|:----:|:---:|
 | CH1 STM32 Portfolio, [Github, Pro Git p1-100](docs/progit.pdf) | **1/10:** [Introduction](lectures/introduction.pdf) | **1/12:** [STM32](lectures/lecture_5_stm32.pdf) | [**Lab 1: Design Document/Repository Setup**](Lab1) |
 | CH6 GPIO/CH8 UART| **1/17:** No Class | **1/19:** UART Communication | [**Lab 2:** LED commands using UART](Lab2) |
