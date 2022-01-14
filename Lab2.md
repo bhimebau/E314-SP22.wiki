@@ -16,7 +16,9 @@ the UART.
 * [CubeMX User's Guide](docs/CubeMX_Manual.pdf)
 * [Nucleo L432KC](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html)
 
-## 2.0) Setting up your path 
+## 2.0) Setting up your path when using SICE Linux Machines
+
+**This section is only relevant if you are using the SICE Linux machines. If you are not go on to section 3.**
 
 Follow the instructions located on this page to add several items
 related to the class to your .bashrc file. The instructions are
@@ -59,8 +61,7 @@ problems absorb too much of the course staff time.
 ## 4.0) Tools Installation on Ubuntu (or other Debian lineage machines)
 
 To build and debug STM32 programs on your local Ubuntu machine, you
-will need to install the build and debug tools. To accomplish this you
-will need to install the following packages.
+will need to install the folloing packages. 
 
 ```bash
 sudo apt install gcc-arm-embedded openocd screen
