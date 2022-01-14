@@ -141,7 +141,7 @@ Write a 500-750 word report based on the introduction to the light sensor projec
 
 **REMEMBER**, you are working with your team/partner in this lab, so:
 
-* Your team will create the design document together.
+* Your team will create the report together. 
 * This all should be committed and pushed to your team repository. 
 * Grab a link to the commit containing your updates. To located this
   link, click on the number on the commit link at the top of you
@@ -164,9 +164,7 @@ Notice that the commit's unique has
   * Repo set up correctly
   * **SUB-TOTAL [40]:**
 
-* Design Document
-  * Section 4 drafted
-  * Appendix B drafted
+* Report
   * **SUB-TOTAL [60]:**
 
 **TOTAL [100]:**
