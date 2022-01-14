@@ -61,16 +61,33 @@ problems absorb too much of the course staff time.
 ## 4.0) Tools Installation on Ubuntu (or other Debian lineage machines)
 
 To build and debug STM32 programs on your local Ubuntu machine, you
-will need to install the folloing packages. 
+will need to install some tools on your VM. 
+
+ARM has made it a bit more difficult to install the compiler in the last year of so. As a result, it is no longer possible to use the ubuntu package manager to install the compiler. To install the ARM tools, you will need to do the following: 
+
+* [Download the binaries of the tools from ARM](https://developer.arm.com/-/media/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2)
+
+* Unpack the tools into /usr/share
 
 ```bash
-sudo apt install gcc-arm-embedded openocd screen
+sudo tar xjf gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 -C /usr/share
 ```
 
-Once the tools have installed, you will also need to install a udev
+* Create links to make the tools accessible across the system
+
+```bash
+sudo ln -s /usr/share/gcc-arm-none-eabi-10.3-2021.10/bin/* /usr/bin/
+```
+
+* Install additional dependencies and tools that are needed 
+
+```bash
+sudo apt install libncurses-dev libncurses5 openocd screen
+```
+
+* Once the tools have installed, you will also need to install a udev
 rule. The udev system assigns permissions to USB devices at the time
 that they are plugged into the machine.
-
 
 ```bash
 sudo cp /usr/local/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d
@@ -108,7 +125,7 @@ issues with exceeding your storage quota.**
 ## 6.0) Creating a Project for the Nucleo-L432KC
 
 Use the **Board Selector** to create a new project for the
-**Nucleu-L432KC**. From the project manager, setup the directories to
+**Nucleu-L412KB**. From the project manager, setup the directories to
 point to the correct location inside of your repository. Set the
 toolchain/IDE dialog to generate a Makefile project. Then generate the
 code.
