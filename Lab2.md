@@ -122,7 +122,7 @@ location is in your nobackup space. Failing to do this may lead to
 issues with exceeding your storage quota.**
 
 
-## 6.0) Creating a Project for the Nucleo-L432KC
+## 6.0) Creating a Project for the Nucleo-L412KB
 
 Use the **Board Selector** to create a new project for the
 **Nucleu-L412KB**. From the project manager, setup the directories to
@@ -139,7 +139,7 @@ find the arm-none-eabi tools.
 
 ```bash
 [bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test] $ ls
-Drivers  Inc  l432_test.ioc  Makefile  Src  startup_stm32l432xx.s  STM32L432KCUx_FLASH.ld
+Drivers  Inc  l432_test.ioc  Makefile  Src  startup_stm32l432xx.s  STM32L412KBUx_FLASH.ld
 [bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test] $
 ```
 
@@ -152,7 +152,7 @@ arm-none-eabi-gcc -c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard 
 ...
 ...
 ...
-arm-none-eabi-gcc build/main.o build/stm32l4xx_it.o build/stm32l4xx_hal_msp.o build/stm32l4xx_hal_tim.o build/stm32l4xx_hal_tim_ex.o build/stm32l4xx_hal_uart.o build/stm32l4xx_hal_uart_ex.o build/stm32l4xx_hal.o build/stm32l4xx_hal_i2c.o build/stm32l4xx_hal_i2c_ex.o build/stm32l4xx_hal_rcc.o build/stm32l4xx_hal_rcc_ex.o build/stm32l4xx_hal_flash.o build/stm32l4xx_hal_flash_ex.o build/stm32l4xx_hal_flash_ramfunc.o build/stm32l4xx_hal_gpio.o build/stm32l4xx_hal_dma.o build/stm32l4xx_hal_dma_ex.o build/stm32l4xx_hal_pwr.o build/stm32l4xx_hal_pwr_ex.o build/stm32l4xx_hal_cortex.o build/stm32l4xx_hal_exti.o build/system_stm32l4xx.o build/startup_stm32l432xx.o -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -specs=nano.specs -TSTM32L432KCUx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/l432_test.map,--cref -Wl,--gc-sections -o build/l432_test.elf
+arm-none-eabi-gcc build/main.o build/stm32l4xx_it.o build/stm32l4xx_hal_msp.o build/stm32l4xx_hal_tim.o build/stm32l4xx_hal_tim_ex.o build/stm32l4xx_hal_uart.o build/stm32l4xx_hal_uart_ex.o build/stm32l4xx_hal.o build/stm32l4xx_hal_i2c.o build/stm32l4xx_hal_i2c_ex.o build/stm32l4xx_hal_rcc.o build/stm32l4xx_hal_rcc_ex.o build/stm32l4xx_hal_flash.o build/stm32l4xx_hal_flash_ex.o build/stm32l4xx_hal_flash_ramfunc.o build/stm32l4xx_hal_gpio.o build/stm32l4xx_hal_dma.o build/stm32l4xx_hal_dma_ex.o build/stm32l4xx_hal_pwr.o build/stm32l4xx_hal_pwr_ex.o build/stm32l4xx_hal_cortex.o build/stm32l4xx_hal_exti.o build/system_stm32l4xx.o build/startup_stm32l432xx.o -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -specs=nano.specs -TSTM32L412KBUx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/l432_test.map,--cref -Wl,--gc-sections -o build/l432_test.elf
 arm-none-eabi-size build/l432_test.elf
    text    data     bss     dec     hex filename
    7968      32    1696    9696    25e0 build/l432_test.elf
