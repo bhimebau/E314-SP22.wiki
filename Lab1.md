@@ -14,7 +14,6 @@
 **These are readings that are required as part of the lab.**
 
 * [Pro Git Book](https://git-scm.com/book/en/v2): Chapter 1-3
-* [Getting Started](docs/getting_started_in_kicad.pdf): Entire Document
 
 
 ## 3) Creating a Virtual Machine
@@ -61,6 +60,9 @@ Additionally, you should add the following users to this repository.
 
 * **Your Partner**
 * bhimebau
+* bschwant
+* spunait
+
 
 ### 4.2) Duplication
 
