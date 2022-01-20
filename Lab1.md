@@ -14,7 +14,6 @@
 **These are readings that are required as part of the lab.**
 
 * [Pro Git Book](https://git-scm.com/book/en/v2): Chapter 1-3
-* [Getting Started](docs/getting_started_in_kicad.pdf): Entire Document
 
 
 ## 3) Creating a Virtual Machine
@@ -61,6 +60,9 @@ Additionally, you should add the following users to this repository.
 
 * **Your Partner**
 * bhimebau
+* bschwant
+* spunait
+
 
 ### 4.2) Duplication
 
@@ -124,7 +126,7 @@ git pull upstream main
 
 ### 5) Report on the Light Sensor Project 
 
-Write a 500-750 word report based on the introduction to the light sensor project and the visit from Andrea Crain. Your report should contain the following sections. 
+Write a 500-750 word report based on the introduction to the light sensor project. Your report should contain the following sections. 
 
 * Problem Statement: What is the problem that needs to be being
   addressed by the embedded system being designed?
@@ -139,7 +141,7 @@ Write a 500-750 word report based on the introduction to the light sensor projec
 
 **REMEMBER**, you are working with your team/partner in this lab, so:
 
-* Your team will create the design document together.
+* Your team will create the report together. 
 * This all should be committed and pushed to your team repository. 
 * Grab a link to the commit containing your updates. To located this
   link, click on the number on the commit link at the top of you
@@ -162,9 +164,7 @@ Notice that the commit's unique has
   * Repo set up correctly
   * **SUB-TOTAL [40]:**
 
-* Design Document
-  * Section 4 drafted
-  * Appendix B drafted
+* Report
   * **SUB-TOTAL [60]:**
 
 **TOTAL [100]:**

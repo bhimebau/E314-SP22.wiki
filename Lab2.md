@@ -16,7 +16,9 @@ the UART.
 * [CubeMX User's Guide](docs/CubeMX_Manual.pdf)
 * [Nucleo L412KB](https://www.st.com/en/evaluation-tools/nucleo-l412kb.html)
 
-## 2.0) Setting up your path 
+## 2.0) Setting up your path when using SICE Linux Machines
+
+**This section is only relevant if you are using the SICE Linux machines. If you are not go on to section 3.**
 
 Follow the instructions located on this page to add several items
 related to the class to your .bashrc file. The instructions are
@@ -59,17 +61,33 @@ problems absorb too much of the course staff time.
 ## 4.0) Tools Installation on Ubuntu (or other Debian lineage machines)
 
 To build and debug STM32 programs on your local Ubuntu machine, you
-will need to install the build and debug tools. To accomplish this you
-will need to install the following packages.
+will need to install some tools on your VM. 
+
+ARM has made it a bit more difficult to install the compiler in the last year of so. As a result, it is no longer possible to use the ubuntu package manager to install the compiler. To install the ARM tools, you will need to do the following: 
+
+* [Download the binaries of the tools from ARM](https://developer.arm.com/-/media/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2)
+
+* Unpack the tools into /usr/share
 
 ```bash
-sudo apt install gcc-arm-embedded openocd screen
+sudo tar xjf gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 -C /usr/share
 ```
 
-Once the tools have installed, you will also need to install a udev
+* Create links to make the tools accessible across the system
+
+```bash
+sudo ln -s /usr/share/gcc-arm-none-eabi-10.3-2021.10/bin/* /usr/bin/
+```
+
+* Install additional dependencies and tools that are needed 
+
+```bash
+sudo apt install libncurses-dev libncurses5 openocd screen
+```
+
+* Once the tools have installed, you will also need to install a udev
 rule. The udev system assigns permissions to USB devices at the time
 that they are plugged into the machine.
-
 
 ```bash
 sudo cp /usr/local/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d
@@ -120,6 +138,7 @@ personal machine, you will need to make sure that the Makefile can
 find the arm-none-eabi tools.
 
 ```bash
+<<<<<<< HEAD
 [bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test] $ ls
 Drivers  Inc  l412_test.ioc  Makefile  Src  startup_stm32l412xx.s  STM32L412KBUx_FLASH.ld
 [bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test] $
