@@ -87,13 +87,14 @@ sudo apt install libncurses-dev libncurses5 openocd screen
 
 * Once the tools have installed, you will also need to install a udev
 rule. The udev system assigns permissions to USB devices at the time
-that they are plugged into the machine.
+that they are plugged into the machine. You will need to pull the updated course files from the upstream repository. 
 
 ```bash
-sudo cp /usr/local/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d
+git pull upstream main
 ```
+In the **embsys_sp22** directory, copy the file **embsys_sp22/openocd/share/openocd/contrib/60-openocd.rules** file to the directory **/etc/udev/rules.d**. You will need to do this copy using **sudo**. 
 
-Restart udev to get the rules to take effect. 
+To bring these rules into effect, you will need to restart udev. 
 
 ```bash
 sudo service udev restart
