@@ -1,7 +1,7 @@
 # Lab2: Using CubeMX to Generate Program Templates
 
 In this lab, you will be using ST's CubeMX program to generate a
-template program for the Nucleo-L432KC board. In this template, you
+template program for the Nucleo-L412KB board. In this template, you
 will be setting up the LED and the UART. You will use this setup to
 create a simple command interpreter to turn the LED on and off through
 the UART.
@@ -14,7 +14,7 @@ the UART.
   [CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html#overview).
 * [ST CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html):
 * [CubeMX User's Guide](docs/CubeMX_Manual.pdf)
-* [Nucleo L432KC](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html)
+* [Nucleo L412KB](https://www.st.com/en/evaluation-tools/nucleo-l412kb.html)
 
 ## 2.0) Setting up your path when using SICE Linux Machines
 
@@ -87,13 +87,14 @@ sudo apt install libncurses-dev libncurses5 openocd screen
 
 * Once the tools have installed, you will also need to install a udev
 rule. The udev system assigns permissions to USB devices at the time
-that they are plugged into the machine.
+that they are plugged into the machine. You will need to pull the updated course files from the upstream repository. 
 
 ```bash
-sudo cp /usr/local/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d
+git pull upstream main
 ```
+In the **embsys_sp22** directory, copy the file **embsys_sp22/openocd/share/openocd/contrib/60-openocd.rules** file to the directory **/etc/udev/rules.d**. You will need to do this copy using **sudo**. 
 
-Restart udev to get the rules to take effect. 
+To bring these rules into effect, you will need to restart udev. 
 
 ```bash
 sudo service udev restart
@@ -138,48 +139,49 @@ personal machine, you will need to make sure that the Makefile can
 find the arm-none-eabi tools.
 
 ```bash
-[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test] $ ls
-Drivers  Inc  l432_test.ioc  Makefile  Src  startup_stm32l432xx.s  STM32L412KBUx_FLASH.ld
-[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test] $
+<<<<<<< HEAD
+[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test] $ ls
+Drivers  Inc  l412_test.ioc  Makefile  Src  startup_stm32l412xx.s  STM32L412KBUx_FLASH.ld
+[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test] $
 ```
 
 Typing ***make** to build the project. This will generate compiler output for each file that is built. The output will look like the following (abreviated to keep the length reasonable): 
 
 ```bash
-[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test] $ make
+[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test] $ make
 mkdir build
-arm-none-eabi-gcc -c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -DUSE_HAL_DRIVER -DSTM32L432xx -IInc -IDrivers/STM32L4xx_HAL_Driver/Inc -IDrivers/STM32L4xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32L4xx/Include -IDrivers/CMSIS/Include -IDrivers/CMSIS/Include -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF"build/main.d" -Wa,-a,-ad,-alms=build/main.lst Src/main.c -o build/main.o
+arm-none-eabi-gcc -c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -DUSE_HAL_DRIVER -DSTM32L412xx -IInc -IDrivers/STM32L4xx_HAL_Driver/Inc -IDrivers/STM32L4xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32L4xx/Include -IDrivers/CMSIS/Include -IDrivers/CMSIS/Include -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF"build/main.d" -Wa,-a,-ad,-alms=build/main.lst Src/main.c -o build/main.o
 ...
 ...
 ...
-arm-none-eabi-gcc build/main.o build/stm32l4xx_it.o build/stm32l4xx_hal_msp.o build/stm32l4xx_hal_tim.o build/stm32l4xx_hal_tim_ex.o build/stm32l4xx_hal_uart.o build/stm32l4xx_hal_uart_ex.o build/stm32l4xx_hal.o build/stm32l4xx_hal_i2c.o build/stm32l4xx_hal_i2c_ex.o build/stm32l4xx_hal_rcc.o build/stm32l4xx_hal_rcc_ex.o build/stm32l4xx_hal_flash.o build/stm32l4xx_hal_flash_ex.o build/stm32l4xx_hal_flash_ramfunc.o build/stm32l4xx_hal_gpio.o build/stm32l4xx_hal_dma.o build/stm32l4xx_hal_dma_ex.o build/stm32l4xx_hal_pwr.o build/stm32l4xx_hal_pwr_ex.o build/stm32l4xx_hal_cortex.o build/stm32l4xx_hal_exti.o build/system_stm32l4xx.o build/startup_stm32l432xx.o -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -specs=nano.specs -TSTM32L412KBUx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/l432_test.map,--cref -Wl,--gc-sections -o build/l432_test.elf
-arm-none-eabi-size build/l432_test.elf
+arm-none-eabi-gcc build/main.o build/stm32l4xx_it.o build/stm32l4xx_hal_msp.o build/stm32l4xx_hal_tim.o build/stm32l4xx_hal_tim_ex.o build/stm32l4xx_hal_uart.o build/stm32l4xx_hal_uart_ex.o build/stm32l4xx_hal.o build/stm32l4xx_hal_i2c.o build/stm32l4xx_hal_i2c_ex.o build/stm32l4xx_hal_rcc.o build/stm32l4xx_hal_rcc_ex.o build/stm32l4xx_hal_flash.o build/stm32l4xx_hal_flash_ex.o build/stm32l4xx_hal_flash_ramfunc.o build/stm32l4xx_hal_gpio.o build/stm32l4xx_hal_dma.o build/stm32l4xx_hal_dma_ex.o build/stm32l4xx_hal_pwr.o build/stm32l4xx_hal_pwr_ex.o build/stm32l4xx_hal_cortex.o build/stm32l4xx_hal_exti.o build/system_stm32l4xx.o build/startup_stm32l412xx.o -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -specs=nano.specs -TSTM32L412KBUx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/l412_test.map,--cref -Wl,--gc-sections -o build/l412_test.elf
+arm-none-eabi-size build/l412_test.elf
    text    data     bss     dec     hex filename
-   7968      32    1696    9696    25e0 build/l432_test.elf
-arm-none-eabi-objcopy -O ihex build/l432_test.elf build/l432_test.hex
-arm-none-eabi-objcopy -O binary -S build/l432_test.elf build/l432_test.bin
-[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test] $
+   7968      32    1696    9696    25e0 build/l412_test.elf
+arm-none-eabi-objcopy -O ihex build/l412_test.elf build/l412_test.hex
+arm-none-eabi-objcopy -O binary -S build/l412_test.elf build/l412_test.bin
+[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test] $
 ```
 You should note that you now have a build directory. This directory will look like the following: 
 
 ```bash
-[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test/build] $ ls
-l432_test.bin             stm32l4xx_hal_dma_ex.lst         stm32l4xx_hal_flash_ramfunc.o  stm32l4xx_hal_pwr.d       stm32l4xx_hal_tim_ex.o
-l432_test.elf             stm32l4xx_hal_dma_ex.o           stm32l4xx_hal_gpio.d           stm32l4xx_hal_pwr_ex.d    stm32l4xx_hal_tim.lst
-l432_test.hex             stm32l4xx_hal_dma.lst            stm32l4xx_hal_gpio.lst         stm32l4xx_hal_pwr_ex.lst  stm32l4xx_hal_tim.o
-l432_test.map             stm32l4xx_hal_dma.o              stm32l4xx_hal_gpio.o           stm32l4xx_hal_pwr_ex.o    stm32l4xx_hal_uart.d
+[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test/build] $ ls
+l412_test.bin             stm32l4xx_hal_dma_ex.lst         stm32l4xx_hal_flash_ramfunc.o  stm32l4xx_hal_pwr.d       stm32l4xx_hal_tim_ex.o
+l412_test.elf             stm32l4xx_hal_dma_ex.o           stm32l4xx_hal_gpio.d           stm32l4xx_hal_pwr_ex.d    stm32l4xx_hal_tim.lst
+l412_test.hex             stm32l4xx_hal_dma.lst            stm32l4xx_hal_gpio.lst         stm32l4xx_hal_pwr_ex.lst  stm32l4xx_hal_tim.o
+l412_test.map             stm32l4xx_hal_dma.o              stm32l4xx_hal_gpio.o           stm32l4xx_hal_pwr_ex.o    stm32l4xx_hal_uart.d
 main.d                    stm32l4xx_hal_exti.d             stm32l4xx_hal_i2c.d            stm32l4xx_hal_pwr.lst     stm32l4xx_hal_uart_ex.d
 main.lst                  stm32l4xx_hal_exti.lst           stm32l4xx_hal_i2c_ex.d         stm32l4xx_hal_pwr.o       stm32l4xx_hal_uart_ex.lst
 main.o                    stm32l4xx_hal_exti.o             stm32l4xx_hal_i2c_ex.lst       stm32l4xx_hal_rcc.d       stm32l4xx_hal_uart_ex.o
-startup_stm32l432xx.d     stm32l4xx_hal_flash.d            stm32l4xx_hal_i2c_ex.o         stm32l4xx_hal_rcc_ex.d    stm32l4xx_hal_uart.lst
-startup_stm32l432xx.o     stm32l4xx_hal_flash_ex.d         stm32l4xx_hal_i2c.lst          stm32l4xx_hal_rcc_ex.lst  stm32l4xx_hal_uart.o
+startup_stm32l412xx.d     stm32l4xx_hal_flash.d            stm32l4xx_hal_i2c_ex.o         stm32l4xx_hal_rcc_ex.d    stm32l4xx_hal_uart.lst
+startup_stm32l412xx.o     stm32l4xx_hal_flash_ex.d         stm32l4xx_hal_i2c.lst          stm32l4xx_hal_rcc_ex.lst  stm32l4xx_hal_uart.o
 stm32l4xx_hal_cortex.d    stm32l4xx_hal_flash_ex.lst       stm32l4xx_hal_i2c.o            stm32l4xx_hal_rcc_ex.o    stm32l4xx_it.d
 stm32l4xx_hal_cortex.lst  stm32l4xx_hal_flash_ex.o         stm32l4xx_hal.lst              stm32l4xx_hal_rcc.lst     stm32l4xx_it.lst
 stm32l4xx_hal_cortex.o    stm32l4xx_hal_flash.lst          stm32l4xx_hal_msp.d            stm32l4xx_hal_rcc.o       stm32l4xx_it.o
 stm32l4xx_hal.d           stm32l4xx_hal_flash.o            stm32l4xx_hal_msp.lst          stm32l4xx_hal_tim.d       system_stm32l4xx.d
 stm32l4xx_hal_dma.d       stm32l4xx_hal_flash_ramfunc.d    stm32l4xx_hal_msp.o            stm32l4xx_hal_tim_ex.d    system_stm32l4xx.lst
 stm32l4xx_hal_dma_ex.d    stm32l4xx_hal_flash_ramfunc.lst  stm32l4xx_hal.o                stm32l4xx_hal_tim_ex.lst  system_stm32l4xx.o
-[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l432_test/build] $ 
+[bhimebau@batman:/nfs/nfs6/home/bhimebau/scratch/l412_test/build] $ 
 ```
 The two files that are important are the **bin** and the **elf**
 file. The **bin** file can be dragged into the folder that is created
