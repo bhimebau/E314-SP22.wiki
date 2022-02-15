@@ -10,8 +10,8 @@
 | CH1 STM32 Portfolio, [Github, Pro Git p1-100](docs/progit.pdf) | **1/10:** [Introduction](lectures/introduction.pdf) | **1/12:** [STM32](lectures/lecture_5_stm32.pdf) | [**Lab 1:** Design Document/Repository Setup](Lab1) |
 | CH6 GPIO/CH8 UART| **1/17:** No Class | **1/19:** [UART Communication](lectures/uart_sp22.pdf), [HNF Presentation](lectures/hnf.pdf) | [**Lab 2:** LED commands using UART](Lab2) |
 | CH5 Debugging/CH7 Interrupts | **1/24:** [Debugging/GDB](lectures/lecture_7_debugging.pdf)/[Gdb Tutorial](Gdb) | **1/26:** [Interrupts](lectures/lecture_8_interrupts.pdf)/[Oscilloscope Protocol Analyzer](lectures/oscilloscope_protocol_analyzer.pdf) | [**Lab 3:** USART Command Terminal](Lab3) |
-| CH10 Clock Tree/CH11 Timers/CH18 RTC| **1/30:** [Systick/RTC](lectures/lecture_12_rtc.pdf) | **2/2:** Timers | [**Lab 4:** Set Time/Date Commands](Lab4) | 
-| CH12 A2D/CH9 DMA| **2/7:** [Timers/Light Sensor](lectures/timers_s20.pdf)| **2/9:** Lab 4 Coding | [**Lab 5:** Sensor Commands for light sensor, battery voltage, and ambient temperature](Lab5)|
+| CH10 Clock Tree/CH11 Timers/CH18 RTC| **1/30:** UART Coding Demo 1 | **2/2:** UART Coding Demo 2 | [**Lab 4:** Set Time/Date Commands](Lab4) | 
+| CH12 A2D/CH9 DMA| **2/7:** [Systick/RTC](lectures/lecture_12_rtc.pdf), [Timers/Light Sensor](lectures/timers_s20.pdf)| **2/9:** Lab 4 Coding | [**Lab 5:** Sensor Commands for light sensor, battery voltage, and ambient temperature](Lab5)|
 | Sensor Read  | **2/14:** No Class | **2/16:** [Analog Electronics](lectures/analog_s20.pdf) | **Lab 5 Continued** |
 | Exam Preparation  | **2/21:** [Exam Review](Exam1) | **2/23:** Midterm Exam | [**Lab 6:** Flash Commands](Lab6) |
 | CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** [Memory](lectures/lecture_13_flash.pdf) | **3/2** Lab 6 Coding | **Lab 6 Continued** |
