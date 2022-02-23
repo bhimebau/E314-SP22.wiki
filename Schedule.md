@@ -13,8 +13,8 @@
 | CH10 Clock Tree/CH11 Timers/CH18 RTC| **1/30:** UART Coding Demo 1 | **2/2:** UART Coding Demo 2 | [**Lab 4:** Set Time/Date Commands](Lab4) | 
 | CH12 A2D/CH9 DMA| **2/7:** [Systick/RTC](lectures/lecture_12_rtc.pdf), [Timers/Light Sensor](lectures/timers_s20.pdf)| **2/9:** Lab 4 Coding | [**Lab 5:** Sensor Commands for light sensor, battery voltage, and ambient temperature](Lab5)|
 | Sensor Read  | **2/14:** [Analog Electronics](lectures/analog_s20.pdf) | **2/16:** Lab 5 Coding | **Lab 5 Continued** |
-| Exam Preparation  | **2/21:** [Exam Review](Exam1) | **2/23:** Midterm Exam | [**Lab 6:** Flash Commands](Lab6) |
-| CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** [Memory](lectures/lecture_13_flash.pdf) | **3/2** Lab 6 Coding | **Lab 6 Continued** |
+| Exam Preparation  | **2/21:** [Exam Review](Exam1), [Memory](lectures/lecture_13_flash.pdf) | **2/23:** [Storage Architecture](lectures/storage_architecture.pdf)| [**Lab 6:** Flash Commands](Lab6) |
+| CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** Exam 1 | **3/2** Lab 6 Coding | **Lab 6 Continued** |
 | Eagle | **3/7:** [PCB Design](lectures/pcb_introduction.pdf) | **3/9:** Eagle Schematic | **Lab 7:** System Schematic Design |
 | Spring Break | **3/14:** Spring Break | **3/16:** Spring Break | Spring Break | 
 | Eagle Documentation  | **3/21:** Eagle Layout | **3/23:** Eagle Librarian | **Lab 8:** PCB Design| 
