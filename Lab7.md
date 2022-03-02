@@ -8,7 +8,7 @@ solution. However, you are allowed to deviate from this design
 assuming that you understand the implications of the difference.
 
 This lab assumes that you have worked through the [kicad
-tutorial](https://docs.kicad-pcb.org/master/en/getting_started_in_kicad/getting_started_in_kicad.pdf). Additionally,
+tutorial](https://docs.kicad.org/6.0/en/getting_started_in_kicad/getting_started_in_kicad.html). Additionally,
 you should pull from the course repository. There is an included
 symbol library and package library that includes the parts that are
 not in the standard libraries for kicad. These parts are in the
