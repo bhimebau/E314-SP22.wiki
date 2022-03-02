@@ -14,15 +14,15 @@
 | CH12 A2D/CH9 DMA| **2/7:** [Systick/RTC](lectures/lecture_12_rtc.pdf), [Timers/Light Sensor](lectures/timers_s20.pdf)| **2/9:** Lab 4 Coding | [**Lab 5:** Sensor Commands for light sensor, battery voltage, and ambient temperature](Lab5)|
 | Sensor Read  | **2/14:** No Class | **2/16:** [Analog Electronics](lectures/analog_s20.pdf) | **Lab 5 Continued** |
 | Exam Preparation  | **2/21:** [Exam Review](Exam1), [Memory](lectures/lecture_13_flash.pdf) | **2/23:** [Storage Architecture](lectures/storage_architecture.pdf)| [**Lab 6:** Flash Commands](Lab6) |
-| CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** Exam 1 | **3/2** Lab 6 Coding | **Lab 6 Continued** |
-| Eagle | **3/7:** [PCB Design](lectures/pcb_introduction.pdf) | **3/9:** Eagle Schematic | **Lab 7:** System Schematic Design |
+| CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** Exam 1 | **3/2** [PCB Design](lectures/pcb_introduction.pdf)/Lab 6 Q/A | **Lab 6 Continued** |
+| Eagle | **3/7:** Schematic | **3/9:** Layout | **Lab 7:** [System Schematic Design](Lab7) |
 | Spring Break | **3/14:** Spring Break | **3/16:** Spring Break | Spring Break | 
-| Eagle Documentation  | **3/21:** Eagle Layout | **3/23:** Eagle Librarian | **Lab 8:** PCB Design| 
-| FreeCAD | **3/28:** Fusion 360 Part Design | **3/30:** Fusion 360 Eagle Integration | **Lab 9:** Design light sensor enclosure | 
-| CH19 Power Management | **4/4:** [Power Modes](lectures/power_modes.pdf)| **4/6:** FreeRTOS Overview |  | 
-| CH23 FreeRTOS | **4/11:** FreeRTOS I  | **4/13** Percepio Tracealyzer | Final Report |
-| Presentations | **4/18:** FreeRTOS II  | **4/20:** Work Session  | No Meeting |
-| Presentations | **4/25:** Work Session  | **4/27:** Work Session  | No Meeting |
+| Eagle Documentation  | **3/21:** Layout  | **3/23:** Libraries | **Lab 8:** [PCB Design](Lab8)| 
+| FreeCAD | **3/28:** Mechanical Design | **3/30:** Electronics/Mechanical Integration | **Lab 9:** [Design light sensor enclosure](Lab9) | 
+| CH19 Power Management | **4/4:** [Power Modes](lectures/power_modes.pdf)| **4/6:** [Power Estimation](power_estimation) |  | 
+| CH23 FreeRTOS | **4/11:** FreeRTOS I  | **4/13** Percepio Tracealyzer | [Final Report](Final_Document) |
+| Presentations | **4/18:** FreeRTOS II  | **4/20:** Work Session  | Work Session |
+| Presentations | **4/25:** Work Session  | **4/27:** Work Session  | Work Session |
 
 * [**Final Project Documentation Due on 4/30 at 11:59 pm**](Final_Document)
 
