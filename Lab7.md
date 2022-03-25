@@ -206,7 +206,7 @@ communicates the packages used in the design and their connections.
 
 Annotating the schematic means assigning unique reference designators
 to each of the components in the schematic. Review the [kicad
-tutorial](https://docs.kicad-pcb.org/master/en/getting_started_in_kicad/getting_started_in_kicad.pdf)
+tutorial](https://docs.kicad.org/6.0/en/getting_started_in_kicad/getting_started_in_kicad.pdf)
 to refresh your memory on how to do this operation.
 
 ### 3.2) Error Checking
