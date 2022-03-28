@@ -1,4 +1,4 @@
-# Power Estimation and Prototype Cost Estimation
+# Lab 10: Power Estimation and Prototype Cost Estimation
 
 ## 1.0) Overview
 
