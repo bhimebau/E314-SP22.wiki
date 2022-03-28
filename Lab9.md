@@ -2,33 +2,27 @@
 
 ## 1.0) Overview
 
-This lab was originally tailored for you to use openSCAD. This is
-still an acceptable solution. However, the tool that was demonstrated
-in class was FreeCAD. It is also acceptable to use a different CAD
-system.
+This lab was tailored to be used with FreeCAD. However, it is acceptable to implement the lab with another 3D CAD package. 
 
-In this lab, you will be designing an enclosure for your circuit board
-using OpenSCAD. You will take your design all the way to the point of
-being ready to 3D print the design. 
+In this lab, you will be designing an enclosure for your circuit
+board. You will take your design all the way to the point of being
+ready to 3D print the design.
 
-![finishedboard](images/v10_offset.PNG)
-![2dlid](images/lid.PNG)
+![finishedboard](images/base_only.PNG)
+![2dlid](images/top_full.PNG)
 
-## 2.0) Installing OpenSCAD
+## 2.0) Installing FreeCAD
 
-OpenSCAD is available for many different platforms - [downloads
-page](https://www.openscad.org/downloads.html). Perform the install
+FreeCAD is available for many different platforms - [downloads
+page](https://www.freecadweb.org/downloads.php). Perform the install
 for your host operating system.
 
-## 3.0) OpenSCAD References
+## 3.0) FreeCAD References
 
-You should work through the tutorial before attempting this lab. The
-"Cheat Sheet" is helpful by providing reminders about commands. The
-"Cheat Sheet" links to pages in the full set of documentation.
+You should work through the tutorial before attempting this lab.
 
-* [tutorial](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/First_Steps)
-* [Cheat Sheet](https://www.openscad.org/cheatsheet/)
-* [Full Documentation](http://www.openscad.org/documentation.html)
+* [Basic Part Design Tutorial](https://wiki.freecadweb.org/Basic_Part_Design_Tutorial)
+* [Full Documentation](https://wiki.freecadweb.org/)
 
 ## 4.0) Design Constraints
 
@@ -81,9 +75,9 @@ communicate with the board.
 You should create a folder named **Lab9** in your course repository with the
 following documents. 
 
-* (75 pts) Design files for the enclosure 
+* (75 pts) Design base for the enclosure 
   * Submit a screen shot image of a 3D rendering of your enclosure.
-* (25 pts) OpenSCAD design files for the lid
+* (25 pts) Design lid for the enclosure
   * Submit a screen shot image of a 3D rendering of your lid.
 
 
