@@ -19,7 +19,7 @@
 | Spring Break | **3/14:** Spring Break | **3/16:** Spring Break | Spring Break | 
 | Eagle Documentation  | **3/21:** Layout  | **3/23:** Libraries | **Lab 8:** [PCB Design](Lab8)| 
 | FreeCAD | **3/28:** [Mechanical Design](lectures/freecad.pdf) | **3/30:** Electronics/Mechanical Integration | **Lab 9:** [Design light sensor enclosure](Lab9) | 
-| CH19 Power Management | **4/4:** [Power Modes](lectures/power_modes.pdf)| **4/6:** Power Analysis Tools | [Power Estimation](power_estimation) | 
+| CH19 Power Management | **4/4:** [Power Modes](lectures/power_modes.pdf)| **4/6:** Power Analysis Tools | **Lab 10:** [Power Estimation](Lab10) | 
 | CH23 FreeRTOS | **4/11:** FreeRTOS I  | **4/13** Percepio Tracealyzer | [Final Report](Final_Document) |
 | Presentations | **4/18:** FreeRTOS II  | **4/20:** Work Session  | Work Session |
 | Presentations | **4/25:** Work Session  | **4/27:** Work Session  | Work Session |
