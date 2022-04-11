@@ -20,7 +20,7 @@
 | Eagle Documentation  | **3/21:** Layout  | **3/23:** Libraries | **Lab 8:** [PCB Design](Lab8)| 
 | FreeCAD | **3/28:** [Mechanical Design](lectures/freecad.pdf) | **3/30:** [Power Modes](lectures/power_modes.pdf) | **Lab 9:** [Design light sensor enclosure](Lab9) | 
 | CH19 Power Management | **4/4:** [Power Supplies](lectures/lecture_11_power_supply.pdf)| **4/6:** [Threads](lectures/thread_slides_updated_s22.pdf) | **Lab 10:** [Power Estimation](Lab10) | 
-| CH23 FreeRTOS | **4/11:** [Bootloader/Power Management](bootloader-power-management.pdf)  | **4/13** FreeRTOS| [Final Report](Final_Document) |
+| CH23 FreeRTOS | **4/11:** [Bootloader/Power Management](lectures/bootloader-power-management.pdf)  | **4/13** FreeRTOS| [Final Report](Final_Document) |
 | | **4/18:** FreeRTOS II  | **4/20:** System Trace  | Work Session |
 | | **4/25:** Work Session  | **4/27:** Work Session  | Work Session |
 
