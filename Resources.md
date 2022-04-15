@@ -1,7 +1,6 @@
 ## Reference Material 
 
 ## Environment Setup
-
 * [1. Kicad Setup](Kicad_Lib)
 * [2. Login Environment Setup](Path_Setup)
 
@@ -17,6 +16,8 @@
 * [STM32L432 Datasheet](docs/stm32l432kc.pdf)
 * [STM32L4 Reference Manual](docs/stm32l432_reference_manual.pdf)
 * [Power Monitor Board](docs/power_monitor.pdf)
+* [Power Monitor Board Application](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-performance-and-debuggers/stm32cubemonpwr.html)
+
 
 ### STM32 Programming
 * [CubeMX User's Guide](docs/CubeMX_Manual.pdf)
