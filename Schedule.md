@@ -15,9 +15,9 @@
 | Sensor Read  | **2/14:** No Class | **2/16:** [Analog Electronics](lectures/analog_s20.pdf) | **Lab 5 Continued** |
 | Exam Preparation  | **2/21:** [Exam Review](Exam1), [Memory](lectures/lecture_13_flash.pdf) | **2/23:** [Storage Architecture](lectures/storage_architecture.pdf)| [**Lab 6:** Flash Commands](Lab6) |
 | CH20 Memory Layout/CH21 Flash Memory Layout | **2/28:** Exam 1 | **3/2** [PCB Design](lectures/pcb_introduction.pdf)/Lab 6 Q/A | **Lab 6 Continued** |
-| Eagle | **3/7:** Schematic | **3/9:** Layout | **Lab 7:** [System Schematic Design](Lab7) |
+| Kicad| **3/7:** Schematic | **3/9:** Layout | **Lab 7:** [System Schematic Design](Lab7) |
 | Spring Break | **3/14:** Spring Break | **3/16:** Spring Break | Spring Break | 
-| Eagle Documentation  | **3/21:** Layout  | **3/23:** Libraries | **Lab 8:** [PCB Design](Lab8)| 
+| Kicad Documentation  | **3/21:** Layout  | **3/23:** Libraries | **Lab 8:** [PCB Design](Lab8)| 
 | FreeCAD | **3/28:** [Mechanical Design](lectures/freecad.pdf) | **3/30:** [Power Modes](lectures/power_modes.pdf) | **Lab 9:** [Design light sensor enclosure](Lab9) | 
 | CH19 Power Management | **4/4:** [Power Supplies](lectures/lecture_11_power_supply.pdf)| **4/6:** [Threads](lectures/thread_slides_updated_s22.pdf) | **Lab 10:** [Power Estimation](Lab10) | 
 | CH23 FreeRTOS | **4/11:** [Bootloader/Power Management](lectures/bootloader-power-management.pdf)  | **4/13** IU Light Sensor Hardware | [Final Report](Final_Document) |
